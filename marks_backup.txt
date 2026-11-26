@@ -1,0 +1,13 @@
+Student Attendance Record
+-------------------------
+Name: Rahul
+Roll Number: 101
+Status: Present
+
+Name: Priya
+Roll Number: 102
+Status: Absent
+
+Name: Arjun
+Roll Number: 103
+Status: Present

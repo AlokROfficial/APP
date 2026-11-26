@@ -1,0 +1,6 @@
+Error Information Log
+---------------------
+Error 1: File not found
+Error 2: Permission denied
+Error 3: Invalid input
+Error 4: Connection timeout

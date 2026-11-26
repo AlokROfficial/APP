@@ -1,0 +1,11 @@
+2026-10-24 09:15:23 INFO User login successful: user_id=101
+Invalid log entry
+2026-10-24 09:16:45 WARNING Disk space is running low: 15% remaining
+2026-10-24 09:17:12 ERROR Failed to connect to database: timeout
+2026-10-24 09:18:30 CRITICAL System crash: kernel panic
+2026-10-24 09:19:05 DEBUG Debugging information: variable x=42
+2026-10-24 09:20:15 INFO User logout successful: user_id=101
+2026-10-24 09:21:45 WARNING High memory usage detected: 85% used
+2026-10-24 09:22:54 INFO Incorrect date format
+2026-10-24 09:23:12 INFO Correct date format
+2026-10-24 09:24:30 INFO User logout successful: user_id=101

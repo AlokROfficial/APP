@@ -1,0 +1,23 @@
+APPLICATION LOG ANALYSIS REPORT
+========================================
+
+Total valid entries: 10
+Total invalid entries: 1
+
+LOG LEVEL SUMMARY:
+----------------------------------------
+DEBUG: 1
+INFO: 5
+WARNING: 2
+ERROR: 1
+CRITICAL: 1
+
+ERROR AND CRITICAL MESSAGES:
+----------------------------------------
+2026-10-24 09:17:12 ERROR Failed to connect to database: timeout
+2026-10-24 09:18:30 CRITICAL System crash: kernel panic
+
+TIMESTAMP SUMMARY:
+----------------------------------------
+Earliest timestamp: 2026-10-24 09:15:23
+Latest timestamp: 2026-10-24 09:24:30
